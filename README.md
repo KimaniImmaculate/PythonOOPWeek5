@@ -23,14 +23,13 @@ The program shows how to use **constructors, encapsulation, and inheritance** in
     - `read()` → prints reading action  
     - `describe()` → gives full details of the book  
 
-
+---
 
 ##  **Question 2 – Polymorphism Challenge**
 
 This program demonstrates **Polymorphism** in Python using different types of vehicles.  
 Each vehicle has the same method (`move()`), but the behavior differs depending on the type of vehicle.
 
----
 
 ##  Classes:
 - **Vehicle** → Base class with `move()` placeholder  
